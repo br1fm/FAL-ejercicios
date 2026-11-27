@@ -4,5 +4,5 @@ En este repositorio podrás encontrar ejercicios correspondientes a las siguient
 
 - Algoritmos iterativos: ejercicios del 1 al 35 y el ejercicio con id 472 de acepta el reto.
 - Algoritmos Recursivos: del 35 al 42.
-- Vuelta atrás (backtracking): 
-- Divide y vencerás (divide and conquer): 
+- Vuelta atrás (backtracking): del 61A a 
+- Divide y vencerás (divide and conquer): del 43 al 60
